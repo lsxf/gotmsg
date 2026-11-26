@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-11%2B-3DDC84?logo=android&logoColor=white" alt="Android 11+">
-  <img src="https://img.shields.io/badge/Release-v1.18.8-2563EB" alt="Release v1.18.8">
+  <img src="https://img.shields.io/badge/Release-v1.19.2-2563EB" alt="Release v1.19.2">
   <img src="https://img.shields.io/badge/Bark-支持-FF6B57" alt="Bark">
   <img src="https://img.shields.io/badge/ntfy-支持-338574" alt="ntfy">
   <img src="https://img.shields.io/badge/Telegram-支持-229ED9" alt="Telegram">
